@@ -52,7 +52,7 @@ export default function Page() {
             <div><dt>Weekdays</dt><dd>8:30 am to 6 pm</dd></div>
             <div><dt>Saturday</dt><dd>10 am to 4 pm, viewings by appointment</dd></div>
             <div><dt>Sunday</dt><dd>Closed, except for open houses</dd></div>
-            <div><dt>Email</dt><dd><a href="mailto:support@dreamr.design">support@dreamr.design</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:support@dreamrdesign.com">support@dreamrdesign.com</a></dd></div>
           </dl>
         </div>
       </div>
